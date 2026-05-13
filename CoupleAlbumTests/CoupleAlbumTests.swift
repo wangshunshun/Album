@@ -1,0 +1,19 @@
+//
+//  CoupleAlbumTests.swift
+//  CoupleAlbumTests
+//
+//  Created by 王顺顺 on 2026/5/13.
+//
+
+import Testing
+@testable import CoupleAlbum
+
+struct CoupleAlbumTests {
+
+    @Test func example() async throws {
+        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+        // Swift Testing Documentation
+        // https://developer.apple.com/documentation/testing
+    }
+
+}

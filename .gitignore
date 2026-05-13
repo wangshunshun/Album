@@ -1,0 +1,13 @@
+# Xcode
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.build/
+
+# macOS
+.DS_Store
+
+# iOS
+*.ipa
+*.dSYM.zip
+*.dSYM
